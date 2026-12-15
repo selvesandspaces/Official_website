@@ -5,6 +5,7 @@ import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import MobileContactBar from "./components/MobileContactBar";
 import RouteMeta from "./components/RouteMeta";
+import ScrollToTop from "./components/ScrollToTop";
 import AuthProvider from "./components/AuthProvider";
 import Home from "./pages/Home";
 
@@ -33,6 +34,7 @@ function App() {
       <AuthProvider>
       <MotionConfig reducedMotion="user">
         <RouteMeta />
+        <ScrollToTop />
         <Navbar />
         <Suspense fallback={<div className="min-h-[70vh]" aria-busy="true" />}>
           <Routes>

@@ -123,6 +123,20 @@ const team = [
     ],
     img: "teamImages/Smruthi.jpeg",
   },
+  {
+    id: 10,
+    name: "Dr. Stany Sathya",
+    title: "Psychiatrist",
+    tags: ["Clinical Psychology", "Psychotherapy", "Pharmacology"],
+    bio: "Hello! I’m Dr. Stany Sathya, a Psychiatrist with an MD from Central Institute of Psychiatry, Ranchi and MBBS from ESIC medical college, Chennai. Looking at mental healthcare with a curious stance, I am guided by humanistic and person-centred work.",
+    fullContent: [
+      "Hello! I’m Dr. Stany Sathya, a Psychiatrist with an MD from Central Institute of Psychiatry, Ranchi and MBBS from ESIC medical college, Chennai. Looking at mental healthcare with a curious stance, I am guided by humanistic and person-centred work. I believe in respecting an individual’s current needs and providing a comfortable space, for the individuals to absolutely be their truest selves. I also believe that, a multidisciplinary approach to management  is the way to go (Pharmacology - Psychotherapy - Family/community-based interventions - intertwined). ",
+      'As said by Carl Rogers, "How can I provide a relationship which this person may use for their own personal growth?" ',
+
+      "And of course, as a proud Michaelite who grew up in and around Adyar, I am thrilled to be back here, now as a part of Selves and Spaces and this new journey.Apart from work, I am always up for coffee and conversations, be it football, philosophy, television, books or politics and i have a knack for meeting new humans and learning different perspectives along the way! ",
+    ],
+    img: "teamImages/stany.jpeg",
+  },
 ];
 
 /* ── Nav controls (shared between mobile and desktop) ── */
@@ -286,7 +300,9 @@ export default function TeamCarousel() {
               style={{ height: "400px", overflow: "hidden" }}
             >
               <AnimatePresence mode="wait">
-                <motion.img loading="lazy" decoding="async"
+                <motion.img
+                  loading="lazy"
+                  decoding="async"
                   key={active}
                   src={current.img}
                   alt={current.name}
@@ -492,7 +508,9 @@ export default function TeamCarousel() {
                 onClick={() => setExpanded(true)}
               >
                 <AnimatePresence mode="wait">
-                  <motion.img loading="lazy" decoding="async"
+                  <motion.img
+                    loading="lazy"
+                    decoding="async"
                     key={active}
                     src={current.img}
                     alt={current.name}
@@ -768,7 +786,9 @@ export default function TeamCarousel() {
                   flexShrink: 0,
                 }}
               >
-                <img loading="lazy" decoding="async"
+                <img
+                  loading="lazy"
+                  decoding="async"
                   src={current.img}
                   alt={current.name}
                   className="w-full h-full object-cover object-top"
@@ -786,7 +806,9 @@ export default function TeamCarousel() {
                 className="md:hidden mb-8 overflow-hidden"
                 style={{ height: "280px" }}
               >
-                <img loading="lazy" decoding="async"
+                <img
+                  loading="lazy"
+                  decoding="async"
                   src={current.img}
                   alt={current.name}
                   className="w-full h-full object-cover object-center"
